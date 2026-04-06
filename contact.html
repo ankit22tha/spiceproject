@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEYALFOODPRODUCTS - Asli Desi Swad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<nav>
+  <a href="index.html" class="logo">
+    <img src="images/DEYAL MAIN LOGO PNG.png" alt="Deyalfoodlogo">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="media.html">Media</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+  </ul>
+  <div class="hamburger">☰</div>
+</nav>
+
+<div class="page" id="page-contact">
+  <div class="contact-hero">
+    <h1>Get in Touch</h1>
+    <p>We'd love to hear from you — whether it's an order query, a wholesale enquiry, or just a recipe tip!</p>
+  </div>
+  <div class="contact-layout">
+    <div class="contact-info">
+      <h2>Let's Start a Conversation</h2>
+      <p>Our team is available Monday to Saturday, 9am–6pm IST. We typically respond within 4 hours.</p>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Our Office</div>
+            <div class="contact-item-val">27, Spice Market Road, Khari Baoli<br>New Delhi – 110006</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div>
+            <div class="contact-item-label">Phone</div>
+            <div class="contact-item-val">+91 98100 12345</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">✉️</div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-val">hello@zaafran.in</div>
+          </div>
+        </div>
+      </div>
+      <div class="social-icons">
+        <a class="social-icon" title="Instagram">📸</a>
+        <a class="social-icon" title="Facebook">👥</a>
+        <a class="social-icon" title="YouTube">▶️</a>
+        <a class="social-icon" title="Twitter">🐦</a>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--dark-brown);margin-bottom:24px">Send us a Message</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="Arjun" />
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Sharma" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="arjun@email.com" />
+      </div>
+      <div class="form-group">
+        <label>Subject</label>
+        <select>
+          <option>General Enquiry</option>
+          <option>Order Support</option>
+          <option>Wholesale & Bulk</option>
+          <option>Product Feedback</option>
+          <option>Partnership</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Your Message</label>
+        <textarea placeholder="Tell us how we can help..."></textarea>
+      </div>
+      <button class="btn-primary" style="width:100%;justify-content:center" onclick="showToast('✅ Message sent! We\'ll reply soon.')"><span>Send Message ✈️</span></button>
+    </div>
+  </div>
+  <div class="map-section">
+    <div class="map-container">
+      🗺️
+      <div class="map-overlay">📍 Zaafran HQ, Khari Baoli, New Delhi</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">DEYAL<span>FOOD PRODUCTS</span></div>
+      <p class="footer-tagline">दयाल मसाले हर खाने में भरपूर स्वाद.....</p>
+      <div class="social-icons">
+        <a class="social-icon" title="Instagram">📸</a>
+        <a class="social-icon" title="Facebook">👥</a>
+        <a class="social-icon" title="YouTube">▶️</a>
+        <a class="social-icon" title="Twitter">🐦</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <div class="footer-links">
+        <a href="#" onclick="navigate('home')">Home</a>
+        <a href="#" onclick="navigate('about')">About Us</a>
+        <a href="#" onclick="navigate('products')">Products</a>
+        <a href="#" onclick="navigate('contact')">Contact</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <div class="footer-links">
+        <a href="#" onclick="filterProducts('whole')">Whole Spices</a>
+        <a href="#" onclick="filterProducts('powder')">Powder Spices</a>
+        <a href="#" onclick="filterProducts('blend')">Spice Blends</a>
+        <a href="#">Gift Packs</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="footer-links">
+        <a href="#">📍 New Delhi, India</a>
+        <a href="#">📞 +91 98100 12345</a>
+        <a href="#">✉️ hello@zaafran.in</a>
+        <a href="#">Mon–Sat, 9–6 IST</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 DEYALFOODPRODUCTS. All rights reserved BY DEVELOPER ANKIT THAKUR.</span>
+    <span>Made with ❤️ in India</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
